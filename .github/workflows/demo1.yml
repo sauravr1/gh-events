@@ -3,6 +3,7 @@ on:
   pull_request:
     types:
       - opened
+  workflw_dispatch:
 jobs:
   deploy:
     runs-on: ubuntu-latest
