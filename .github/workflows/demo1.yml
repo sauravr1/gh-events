@@ -3,6 +3,17 @@ on:
   pull_request:
     types:
       - opened
+    branches:
+      - main
+      - 'dev-*'
+      - 'feat/**'
+  push:
+    branches:
+      - main
+      - 'dev-*'
+      - 'feat/**'
+    path-ignore:
+      - '.github/workflows/*'
   workflow_dispatch:
 jobs:
   deploy:
